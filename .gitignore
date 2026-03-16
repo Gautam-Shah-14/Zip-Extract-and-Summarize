@@ -1,0 +1,10 @@
+venv/
+.env
+logs/
+
+demo_ollama.ipynb
+demo.ipynb
+
+__pycache__/
+
+extracted_readmes/
